@@ -16,6 +16,6 @@
     "dotenv": "^4.0.0",
     "express": "^4.16.2",
     "mongoose": "^4.13.6",
-    "socket.io": "^2.0.4"
+    "socket.io": "^2.5.1"
   }
 }
